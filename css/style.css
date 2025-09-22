@@ -1,0 +1,152 @@
+/* Importation de la police Poppins depuis Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+/* Suppression des marges par défaut pour le HTML et le body */
+html, body {
+    margin: 0;
+}
+
+/* Application de la boîte de dimensionnement et de la police par défaut */
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Suppression de la décoration des liens et héritage de la couleur */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Style pour l'en-tête */
+header {
+    display: flex; /* Alignement des éléments en ligne */
+    justify-content: space-between; /* Espacement entre les éléments */
+    max-width: 1080px; /* Largeur maximale de l'en-tête */
+    margin: auto; /* Centrage horizontal */
+    padding: 45px 15px; /* Espacement interne */
+}
+
+/* Taille du logo dans l'en-tête */
+#logo {
+    width: 260px;
+}
+
+/* Suppression des styles par défaut pour les listes dans l'en-tête */
+header ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Style pour le contenu principal */
+main {
+    max-width: 1080px; /* Largeur maximale */
+    margin: auto; /* Centrage horizontal */
+}
+
+/* Style pour le pied de page */
+footer {
+    text-align: center; /* Centrage du texte */
+    font-size: 12px; /* Taille de police réduite */
+}
+
+/* --- Section : Liste des œuvres --- */
+
+/* Conteneur des œuvres, affichées en grille flexible */
+#liste-oeuvres {
+    display: flex;
+    flex-wrap: wrap; /* Permet le retour à la ligne si nécessaire */
+}
+
+/* Style pour chaque œuvre */
+.oeuvre {
+    width: 33.33%; /* Chaque œuvre occupe un tiers de la largeur */
+    padding: 15px; /* Espacement interne */
+}
+
+/* Les images des œuvres occupent toute la largeur de leur conteneur */
+.oeuvre img {
+    width: 100%;
+}
+
+/* Style pour les titres des œuvres et des détails */
+.oeuvre h2, #detail-oeuvre h1 {
+    text-transform: uppercase; /* Texte en majuscules */
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 600; /* Texte en gras */
+    font-size: 30px; /* Taille de police */
+}
+
+/* Style pour les descriptions courtes */
+.oeuvre .description, #detail-oeuvre .description {
+    font-style: italic; /* Texte en italique */
+    margin-top: 0;
+    font-size: 12px; /* Taille de police réduite */
+    margin-bottom: 20px;
+}
+
+/* --- Section : Détails d'une œuvre --- */
+
+/* Conteneur principal pour les détails d'une œuvre */
+#detail-oeuvre {
+    display: flex; /* Affichage en ligne des éléments */
+    flex-wrap: wrap; /* Retour à la ligne si nécessaire */
+    align-items: end; /* Alignement des éléments en bas */
+    margin-bottom: 100px;
+    margin-top: 75px;
+    font-size: 14px; /* Taille de police */
+    padding: 0 15px; /* Espacement interne horizontal */
+}
+
+/* Conteneur pour l'image de l'œuvre */
+#img-oeuvre {
+    margin-right: 25px; /* Espacement à droite */
+}
+
+/* Style pour l'image dans les détails */
+#img-oeuvre img {
+    max-width: 470px; /* Largeur maximale */
+    margin: auto; /* Centrage horizontal */
+    display: block; /* Affichage en bloc */
+}
+
+/* Conteneur pour le contenu textuel des détails */
+#contenu-oeuvre {
+    max-width: 470px; /* Largeur maximale */
+}
+
+/* --- Section : Responsiveness (Adaptation mobile) --- */
+
+/* Adaptation pour les écrans de largeur inférieure à 850px */
+@media (max-width: 850px) {
+    .oeuvre {
+        width: 50%; /* Chaque œuvre occupe la moitié de la largeur */
+    }
+
+    #img-oeuvre {
+        margin-right: 0; /* Suppression de l'espacement à droite */
+        width: 100%; /* L'image occupe toute la largeur */
+    }
+
+    #img-oeuvre img {
+        width: 100%; /* L'image s'adapte à la largeur du conteneur */
+    }
+
+    #contenu-oeuvre {
+        width: 100%; /* Le contenu textuel occupe toute la largeur */
+        margin: auto; /* Centrage horizontal */
+    }
+}
+
+/* Adaptation pour les écrans de largeur inférieure à 600px */
+@media (max-width: 600px) {
+    .oeuvre {
+        width: 100%; /* Chaque œuvre occupe toute la largeur */
+    }
+
+    #logo {
+        width: 200px; /* Réduction de la taille du logo */
+    }
+}
